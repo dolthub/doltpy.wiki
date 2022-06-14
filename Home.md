@@ -2,7 +2,7 @@ Docs have been moved from Dolt documentation here.
 
 # Dolt Python
 
-- [Python SQL Clients](sql-clients.md): For integrations and production Dolt Python.
+- [Python SQL Clients](sql-clients): For integrations and production Dolt Python.
 - [Doltpy](doltpy.md): For new users, experimentation and testing
 
 ## Summary
